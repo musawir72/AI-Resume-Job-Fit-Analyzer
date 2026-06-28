@@ -1,0 +1,16 @@
+Backend Engineer, Acme Corp (2021-2024)
+- Built a payment processing system using Stripe, handling over $2M in monthly transaction volume.
+- Led a team of 3 engineers to redesign the order fulfillment service.
+- Optimized PostgreSQL queries, cutting average API latency by 40%.
+- Designed and shipped a REST API used by 50+ internal services.
+- Wrote integration tests with pytest, raising backend coverage from 60% to 92%.
+
+Software Engineer, Startup Inc (2019-2021)
+- Implemented a real-time notification system using WebSockets and Redis pub/sub.
+- Migrated a monolithic Flask app to a set of Dockerized microservices.
+- Set up CI/CD pipelines with GitHub Actions, reducing deploy time from 30 minutes to 5.
+- Mentored 2 junior engineers on backend best practices and code review.
+
+Side Projects
+- Built a personal finance tracker using FastAPI and React, deployed on a small VPS.
+- Contributed to an open-source Python ORM library, fixing concurrency bugs in connection pooling.
